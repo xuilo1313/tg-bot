@@ -1,0 +1,6 @@
+# Последняя стабильная ветка aiogram 3.x
+aiogram>=3.13,<4
+aiosqlite>=0.20
+APScheduler>=3.10
+python-dotenv>=1.0
+tzdata>=2024.1
